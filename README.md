@@ -1,52 +1,27 @@
-# NTG OPTN–TBK1 TKM in silico triage
+# Controlled-grid OPTN–TBK1 replication for PIM-2026-0032
 
-This repository contains the **processed data, analysis outputs, and figure source files** for a
-hypothesis-generating *in silico* triage study of traditional Korean medicine (TKM)-derived
-compounds at the OPTN–TBK1 interface region, in the context of normal-tension glaucoma (NTG).
+This release accompanies the major revision of:
 
-> **Scope / disclaimer.** This work does **not** claim therapeutic efficacy, protein–protein
-> interaction (PPI) disruption, or E50K-selective inhibition. It prioritizes *interface-adjacent
-> candidate compounds* and reports methodological findings, including a blind-center grid-placement
-> artifact, a glycoside size-bias case, and the limits of rigid docking for mutation-state
-> selectivity. All results are computational prioritizations and require experimental validation.
+> **Controlled-grid computational triage of traditional Korean medicine-derived compounds at the OPTN–TBK1 interface region in normal-tension glaucoma**
 
-## What is in this repository
+The authoritative reproducibility package is attached to GitHub release `v2.0.0-major-revision-20260828` and deposited at [Zenodo DOI 10.5281/zenodo.22131613](https://doi.org/10.5281/zenodo.22131613). It contains prepared inputs, commands and logs, **440/440** per-seed result records and top-pose PDBQT files (11 compounds × 4 receptor systems × 10 seeds), corrected tables, RMSD analysis, final figures, scripts, QA reports, and SHA-256 manifests.
 
-```
-data/
-  final_tables/          Final decision table, paper Table 2 (processed), decision README
-  docking_scores/        Per-pose scores with ligand efficiency
-  pose_contact_metrics/  Pose/contact summary, RMSD summary, raw pose-contact table, verdicts
-figures/
-  Figure1..5 (PNG previews) + source_svg/ (editable vector sources)
-docs/
-  software_versions.txt  Exact tool versions used
-  methods_notes.md       Short methods notes (grids, thresholds, definitions)
-```
+The run was an **independent controlled-grid replication for coordinate recovery** because the exact prepared inputs and final pose coordinates from the historical analysis were unavailable. It is not represented as an exact reproduction of that historical run.
 
-This repository intentionally provides **processed data and analysis files**, not every raw
-docking output. Source protein structures are the experimental complexes **PDB 5EOF** (wild-type
-OPTN(26–103)/TBK1 CTD) and **PDB 5EOA** (E50K), publicly available from the RCSB PDB.
+## Release record
 
-## Key methodological points
+- Release asset: `PIM0032_independent_controlled_grid_replication_v2.0.0.zip`
+- Size: `16,309,994 bytes`
+- ZIP members: `1,620`
+- SHA-256: `4be8321be5597e611ce817b7cd35c5f8c41d693291e14e072d45ec7512bc1a43`
+- Source run archive SHA-256: `2825a7b7d2cbda5166ae0d473db6711d1bc91f6f56ff1b27de8c06e1ba189165`
 
-- Only the residue-50 side-chain-averaged grid (identical wild-type/E50K centers) constitutes a
-  controlled mutation-state comparison; independent blind-center grids were up to ~11.9 Å apart.
-- Pose reproducibility = fraction of receptor systems with a low-RMSD pose cluster
-  (median pairwise heavy-atom RMSD ≤ 2.0 Å).
-- Ligand efficiency = docking score divided by heavy-atom count.
+The repository tree predating this release is historical processed-analysis material. For the major revision, use the attached release asset and its checksum sidecar.
 
-## Software
+## Claim boundary
 
-Python 3.12.13, Uni-Dock v1.1.3, Open Babel 3.1.0, UCSF ChimeraX 1.12. Exact versions are in
-`docs/software_versions.txt`.
-
-## Citation
-
-A Zenodo DOI will be added here after repository archiving. Associated manuscript: Yoo B.
-"Hypothesis-generating computational triage of traditional Korean medicine-derived compounds as
-candidate OPTN–TBK1 interface-region compounds in normal-tension glaucoma" (submitted).
+These docking outputs are hypothesis-generating computational triage. They do not establish binding, OPTN–TBK1 disruption, E50K selectivity, therapeutic efficacy, or clinical relevance. Seed stability was heterogeneous and often multimodal; no ligand had a median direct RMSD ≤2 Å in all four receptor systems.
 
 ## License
 
-Data and documentation are released under CC BY 4.0 (see `LICENSE`).
+Data and documentation are released under [CC BY 4.0](LICENSE).
