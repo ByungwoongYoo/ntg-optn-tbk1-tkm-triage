@@ -43,9 +43,9 @@ Python 3.12.13, Uni-Dock v1.1.3, Open Babel 3.1.0, UCSF ChimeraX 1.12. Exact ver
 
 ## Citation
 
-A Zenodo DOI will be added here after repository archiving. Associated manuscript: Yoo B.
-"Hypothesis-generating computational triage of traditional Korean medicine-derived compounds as
-candidate OPTN–TBK1 interface-region compounds in normal-tension glaucoma" (submitted).
+Byungwoong Yoo (2026). Receptor Assembly Changes the Interpretation of Natural Product Docking at the Optineurin-TANK-Binding Kinase 1 Interface. *Perspectives on Integrative Medicine*, 5(3), 226–233. [10.56986/pim.2026.10.007](https://doi.org/10.56986/pim.2026.10.007)
+
+This repository contains processed data and figures from an earlier stage of the study. The published paper’s computational supplement includes the pair-only and four-chain docking outputs used to compare receptor assemblies. Dataset DOI: [10.5281/zenodo.23028013](https://doi.org/10.5281/zenodo.23028013).
 
 ## License
 
